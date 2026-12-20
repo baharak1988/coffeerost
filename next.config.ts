@@ -6,6 +6,7 @@ const demo =
 
 const nextConfig: NextConfig = {
   output: demo ? "export" : "standalone",
+  trailingSlash: demo ? true : undefined,
   basePath: process.env.NEXT_PUBLIC_BASE_PATH || undefined,
   images: { unoptimized: true },
   experimental: {
