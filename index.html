@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#19110c">
+  <title>Tumble — coffee, from the bean to the cup</title>
+  <meta name="description" content="A coffee roaster's site told as one scroll: beans fall into the grinder, the grounds fill the basket, the machine pulls a shot, and the cup lands in front of you.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400;1,9..144,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main>
+    <!-- The story: a tall section with one screen pinned inside it. The pictures, the huge
+         words and the captions are built by js/main.js from the lists at the top of that file. -->
+    <section class="tumble" id="tumble" aria-label="From the bean to the cup">
+      <div class="ts-stage">
+        <header class="ts-head">
+          <a class="ts-brand" href="#" data-brand><i aria-hidden="true"></i></a>
+          <nav class="ts-nav" id="nav" aria-label="Main"></nav>
+          <a class="ts-cta" href="#shop">Subscribe</a>
+        </header>
+
+        <div class="ts-room" aria-hidden="true"></div>
+        <ol class="ts-rail" id="rail" aria-hidden="true"></ol>
+
+        <!-- the strip the camera travels down: everything in it moves together -->
+        <div class="ts-window"><div class="ts-world">
+          <div class="ts-hero" id="hero"></div>
+          <div class="ts-scene" id="scene"></div>
+        </div></div>
+
+        <p class="ts-cue" aria-hidden="true">Scroll <i>↓</i></p>
+      </div>
+    </section>
+
+    <!-- take it home -->
+    <section id="shop" class="tshop">
+      <div class="tshop-in">
+        <div class="tshop-bag" data-rv>
+          <img src="img/bag.webp" alt="" draggable="false">
+          <div class="tshop-print" id="print" aria-hidden="true"></div>
+        </div>
+        <div class="tshop-copy">
+          <p class="tshop-eyebrow" id="shop-eyebrow" data-rv><i></i></p>
+          <h2 id="shop-title" data-rv></h2>
+          <p class="tshop-text" id="shop-text" data-rv></p>
+          <div class="tshop-roasts" id="roasts" role="radiogroup" aria-label="Roast" data-rv></div>
+          <div class="tshop-grinds" id="grinds" role="radiogroup" aria-label="Grind" data-rv></div>
+          <div class="tshop-buy" data-rv>
+            <button type="button" class="tshop-go" id="go"></button>
+            <p id="choice" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="tfoot">
+    <div class="tfoot-in">
+      <div class="tfoot-lead">
+        <p class="tfoot-line" id="foot-line"></p>
+        <form class="tfoot-news" id="news">
+          <label for="news-email" id="news-label"></label>
+          <div id="news-row">
+            <input id="news-email" type="email" required autocomplete="email">
+            <button type="submit" id="news-button"><i aria-hidden="true">→</i></button>
+          </div>
+        </form>
+      </div>
+      <div class="tfoot-visit" id="visit"></div>
+    </div>
+    <div class="tfoot-base">
+      <a class="tfoot-brand" href="#" data-brand><i aria-hidden="true"></i></a>
+      <span id="foot-small"></span>
+      <span class="tfoot-legal" id="foot-legal"></span>
+    </div>
+  </footer>
+
+  <script src="js/vendor/gsap.min.js"></script>
+  <script src="js/vendor/ScrollTrigger.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

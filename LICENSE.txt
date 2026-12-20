@@ -1,0 +1,48 @@
+SMARTDUKE STUDIO — COMMERCIAL LICENSE
+Tumble template
+
+Copyright (c) 2026 SmartDuke Technologies.
+
+HOW MANY WEBSITES
+  • FREE ACCOUNT, MONTHLY AND YEARLY: use this template on ONE website,
+    your own or one client's. A second website needs Lifetime.
+  • LIFETIME: use this template on as many websites as you like, for
+    yourself and for any number of clients.
+  • BOUGHT EARLIER: you keep the licence you bought with. The details
+    are on https://smartduke.studio/license
+
+WHAT YOU MAY DO
+  • Modify it however you like.
+  • Use what you build commercially, and charge your clients for the
+    work you do.
+  • Hand the finished website to your client. The client may run and
+    change that website, but not reuse this template for another.
+  • Keep the websites you started while subscribed, if you cancel
+    Monthly or Yearly.
+
+WHAT YOU MAY NOT DO
+  • Resell, redistribute or sub-license the template itself, modified
+    or not, on any plan, Lifetime included.
+  • Share your account or downloads outside your team
+    (single seat; up to five people in one organisation — write to us
+    for larger teams).
+  • Include a template in a marketplace, starter kit or course.
+
+THIRD-PARTY ASSETS
+  Fonts are Google Fonts (open licences). GSAP is free for all uses.
+  Three.js is MIT.
+
+DEMO MEDIA
+  Every photograph, film, image and 3D asset in this download is a
+  DEMO PLACEHOLDER, included only so the template runs and previews
+  complete. It is NOT licensed for use on a live or production
+  website, in a client's product, or anywhere else, and may not be
+  extracted, redistributed or resold. This licence covers the code.
+  Replace all media with your own or properly licensed media before
+  launch. README lists what the media is and how it was made.
+
+NO WARRANTY
+  Provided "as is", without warranty of any kind. SmartDuke is not
+  liable for any claim or damages arising from its use.
+
+Questions: support@smartduke.com
